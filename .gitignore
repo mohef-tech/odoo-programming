@@ -1,0 +1,16 @@
+# Odoo source code (jangan di-push, terlalu besar & bukan kode sendiri)
+odoo19/
+
+# Python virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+
+# Odoo runtime files
+*.log
+.odoo_filestore/
