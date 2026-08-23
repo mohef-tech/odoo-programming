@@ -13,8 +13,8 @@
 
 - [x] **Phase 1 — Setup Environment** (Homebrew, Python 3.12, PostgreSQL 15, venv, Odoo 19 source, database jalan di localhost:8069)
 - [x] **Phase 2 — Python Refresh** (Variables, Functions, Lists/Loops, Conditions, Class/OOP, Inheritance — semua dipraktikkan di `latihan/`)
-- [ ] Phase 3 — Odoo Fundamentals (module structure, manifest, install module)
-- [ ] Phase 4 — ORM & Models
+- [x] **Phase 3 — Odoo Fundamentals** (struktur module, `__init__.py` & `__manifest__.py`, create/install/uninstall module custom pertama: `my_first_module`)
+- [x] **Phase 4 — ORM & Models** (model `Student`, `Teacher`, `Course` di `custom-addons/my_first_module/models/`; relasi Many2one, One2many, Many2many; CRUD dasar via Odoo shell — terbukti nyata di PostgreSQL)
 - [ ] Phase 5 — XML Views
 - [ ] Phase 6 — Security
 - [ ] Phase 7 — Business Logic
