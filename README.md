@@ -29,11 +29,16 @@ Lihat detail lengkap di [`docs/progress.md`](docs/progress.md)
 
 - [x] Phase 1 — Setup Environment
 - [x] Phase 2 — Python Refresh
-- [ ] Phase 3 — Odoo Fundamentals
-- [ ] Phase 4 — ORM & Models
+- [x] Phase 3 — Odoo Fundamentals
+- [x] Phase 4 — ORM & Models
 - [ ] Phase 5 — XML Views
 - [ ] Phase 6 — Security
 - [ ] Phase 7 — Business Logic
 - [ ] Phase 8 — Complete Project (Library Management System)
 - [ ] Phase 9 — Testing & Git
 - [ ] Phase 10 — API & Deployment
+
+## Hasil Modul
+
+- **my_first_module** — modul custom pertama (`custom-addons/my_first_module/`): struktur module, `__init__.py`, dan `__manifest__.py`.
+- **Model ORM** — model `Student`, `Teacher`, dan `Course` dengan relasi Many2one, One2many, dan Many2many; CRUD dasar diuji lewat Odoo shell dan terbukti tersimpan di PostgreSQL.
